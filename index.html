@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<meta charset="UTF-8">
+<title>Q-Pilot</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<h1>Q-Pilot Dashboard</h1>
+
+<div class="dashboard">
+
+<div class="card">
+<h3>Open CAPAs</h3>
+<p id="count">0</p>
+</div>
+
+</div>
+
+<h2>Create CAPA</h2>
+
+<input id="title" placeholder="Issue title">
+<input id="root" placeholder="Root cause">
+
+<select id="status">
+<option>Open</option>
+<option>In Progress</option>
+<option>Closed</option>
+</select>
+
+<button onclick="addCapa()">Add</button>
+
+<ul id="list"></ul>
+
+<script src="renderer.js"></script>
+
+</body>
+
+</html>
